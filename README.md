@@ -19,11 +19,20 @@ Tkinter and SQLite are included with the standard Windows Python distribution.
 
 ## Run the application
 
-From this folder, run:
+### Run from source
+
+Open PowerShell in the project root (the folder containing `main.py`), then run:
 
 ```powershell
 py main.py
 ```
+
+If PowerShell cannot find `main.py`, change to the project root and retry.
+
+### Run the packaged Windows app
+
+Run `dist\ScreenOCR\ScreenOCR.exe`. Keep the entire `dist\ScreenOCR` folder
+together, including its `_internal` directory.
 
 Use **Capture Full Screen**, **Select Screen Region**, or **Open Image** to
 provide an image. OCR runs automatically and its result appears in the editable
