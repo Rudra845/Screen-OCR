@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+
+Tesseract-OCR/*.exe
+!Tesseract-OCR/tesseract.exe
+Tesseract-OCR/*.html
+Tesseract-OCR/doc/*
+!Tesseract-OCR/doc/LICENSE
+Tesseract-OCR/tessdata/*
+!Tesseract-OCR/tessdata/eng.traineddata
